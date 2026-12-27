@@ -119,7 +119,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Product Category Contribution
 - Payment Method Analysis
 
-![Executive Overview](Dashboard%20Screenshots/Executive_Overview.png)
+<img width="434" height="243" alt="Screenshot 2026-12-27 104108" src="https://github.com/user-attachments/assets/119776c1-5b08-4eb9-bb02-ed94d174a59d" />
 
 ### 2. Customer Intelligence
 
@@ -137,7 +137,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Top 10 Customers by Total Spending
 - Monthly Sales and Average Order Value Analysis
 
-![Customer Intelligence](Dashboard%20Screenshots/Customer_Intelligence.png)
+<img width="428" height="243" alt="Screenshot 2026-12-27 104315" src="https://github.com/user-attachments/assets/cfef64d9-4dd6-4fa8-9057-11e7bb5d2123" />
 
 ### 3. Product & Seller Performance
 
@@ -154,7 +154,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Top 10 Sellers by Sales
 - Product Category Sales Distribution
 
-![Product and Seller Performance](Dashboard%20Screenshots/Product_Seller_Performance.png)
+<img width="572" height="320" alt="Screenshot 2026-12-27 104400" src="https://github.com/user-attachments/assets/33426909-83a8-4fbf-8e1c-b2039abc0023" />
 
 ### 4. Delivery & Payment Analytics
 
@@ -173,7 +173,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Payment Method Analysis
 - Average Installments by Payment Method
 
-![Delivery and Payment Analytics](Dashboard%20Screenshots/Delivery_Payment_Analytics.png)
+<img width="575" height="323" alt="Screenshot 2026-12-27 104421" src="https://github.com/user-attachments/assets/5bf32180-29cc-4632-a9cf-0a20ff2469ae" />
 
 ## 📌 Key Business Insights
 
