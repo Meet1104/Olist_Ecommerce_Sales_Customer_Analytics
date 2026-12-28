@@ -119,7 +119,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Product Category Contribution
 - Payment Method Analysis
 
-<img width="434" height="243" alt="Screenshot 2026-12-27 104108" src="https://github.com/user-attachments/assets/119776c1-5b08-4eb9-bb02-ed94d174a59d" />
+<img width="1920" height="1080" alt="Delivery_Payment_Analytics" src="https://github.com/user-attachments/assets/f9dca903-f7cb-4d53-bc2d-127be6e8c3d9" />
 
 ### 2. Customer Intelligence
 
@@ -137,7 +137,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Top 10 Customers by Total Spending
 - Monthly Sales and Average Order Value Analysis
 
-<img width="428" height="243" alt="Screenshot 2026-12-27 104315" src="https://github.com/user-attachments/assets/cfef64d9-4dd6-4fa8-9057-11e7bb5d2123" />
+<img width="1920" height="1080" alt="Customer_Intelligence" src="https://github.com/user-attachments/assets/b18d8ee5-60e2-4383-abb4-54bac72338cd" />
 
 ### 3. Product & Seller Performance
 
@@ -154,7 +154,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Top 10 Sellers by Sales
 - Product Category Sales Distribution
 
-<img width="572" height="320" alt="Screenshot 2026-12-27 104400" src="https://github.com/user-attachments/assets/33426909-83a8-4fbf-8e1c-b2039abc0023" />
+<img width="1920" height="1080" alt="Product_Seller_Performance" src="https://github.com/user-attachments/assets/9c6fa013-fb52-4ec7-89d8-25333af1805a" />
 
 ### 4. Delivery & Payment Analytics
 
@@ -173,7 +173,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Payment Method Analysis
 - Average Installments by Payment Method
 
-<img width="575" height="323" alt="Screenshot 2026-12-27 104421" src="https://github.com/user-attachments/assets/5bf32180-29cc-4632-a9cf-0a20ff2469ae" />
+<img width="1920" height="1080" alt="Delivery_Payment_Analytics_Final" src="https://github.com/user-attachments/assets/df3a9ff1-ee90-4066-9c43-fbd6f002987a" />
 
 ## 📌 Key Business Insights
 
