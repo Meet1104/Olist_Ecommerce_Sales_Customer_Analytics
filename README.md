@@ -119,7 +119,7 @@ The Power BI dashboard consists of four interactive pages, each designed to anal
 - Product Category Contribution
 - Payment Method Analysis
 
-<img width="1920" height="1080" alt="Delivery_Payment_Analytics" src="https://github.com/user-attachments/assets/f9dca903-f7cb-4d53-bc2d-127be6e8c3d9" />
+<img width="1920" height="1080" alt="Executive_Overview" src="https://github.com/user-attachments/assets/ad2aed69-5f6a-48fa-90e2-b01f9006b5b4" />
 
 ### 2. Customer Intelligence
 
